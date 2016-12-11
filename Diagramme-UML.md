@@ -1,1 +1,1 @@
-[[https://github.com/Mathieu-R/Konopolis/blob/dev-mvc/uml/Konopolis_UML_V2.png|alt=UML]]
+[[https://github.com/Mathieu-R/Konopolis/blob/dev-mvc/uml/Konopolis_UML_V3.png|alt=UML]]
